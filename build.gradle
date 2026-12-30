@@ -226,7 +226,7 @@ dependencies {
 
     testImplementation group: 'org.testcontainers', name: 'postgresql', version: '1.21.4'
 
-    testImplementation group: 'com.h2database', name: 'h2', version: '2.5.252'
+    testImplementation group: 'com.h2database', name: 'h2', version: '2.6.260'
 
     contractTestImplementation group: 'au.com.dius.pact.consumer', name: 'junit5',  version: versions.pact_version
 
